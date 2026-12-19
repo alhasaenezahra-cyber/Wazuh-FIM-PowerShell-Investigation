@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Excerpt only. Add the directory entry to the existing syscheck block. -->
+<!-- Replace the generic path with the authorised test directory. -->
+<syscheck>
+  <disabled>no</disabled>
+  <frequency>43200</frequency>
+  <directories realtime="yes">C:\FIM-Lab</directories>
+</syscheck>

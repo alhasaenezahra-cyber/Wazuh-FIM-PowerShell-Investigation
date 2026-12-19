@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Add this directory entry to the existing syscheck block. -->
+<syscheck>
+  <directories realtime="yes">C:\FIM-Lab</directories>
+</syscheck>
